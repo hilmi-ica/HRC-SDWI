@@ -17,6 +17,19 @@ Sharing MATLAB code and data for reproducing results and facilitating review.
 * [YALMIP: A Toolbox for Modeling and Optimization in MATLAB](https://yalmip.github.io)
 * [Gurobi Optimization](https://www.gurobi.com)
 
-## SICE Festival 2026 with Annual Conference
+## Reference
 
+M. Hilmi and M. A. Lundteigen, "Hierarchical Fault-Tolerant Control on Subsea Seawater Injection Systems," 2026 SICE Festival with Annual Conference (SICE FES), Yokohama, Japan, 2026, pp. 832-839, doi: 10.23919/SICEFES71276.2026.11739180.
+```
+@INPROCEEDINGS{HRC-SDWI,
+  author={Hilmi, Muhammad and Lundteigen, Mary Ann},
+  booktitle={2026 SICE Festival with Annual Conference (SICE FES)}, 
+  title={Hierarchical Fault-Tolerant Control on Subsea Seawater Injection Systems}, 
+  year={2026},
+  volume={},
+  number={},
+  pages={832-839},
+  doi={10.23919/SICEFES71276.2026.11739180}
+}
+```
 This repository directly supports data and code for our paper submission.
