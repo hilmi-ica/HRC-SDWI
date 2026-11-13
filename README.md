@@ -32,4 +32,3 @@ M. Hilmi and M. A. Lundteigen, "Hierarchical Fault-Tolerant Control on Subsea Se
   doi={10.23919/SICEFES71276.2026.11739180}
 }
 ```
-This repository directly supports data and code for our paper submission.
