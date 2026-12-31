@@ -4,7 +4,7 @@ This repository contains simulations for faulted cascade pump on the subsea seaw
 
 ## Purpose
 
-Sharing MATLAB code and data for reproducing results and facilitating review.
+Sharing code and data for reproducing results.
 
 ## Repository Structure
 
